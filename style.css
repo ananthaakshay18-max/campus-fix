@@ -1,0 +1,198 @@
+
+
+
+:root {
+    --primary: #0066ff;      /* switch to a bright blue */
+    --primary-dark: #004bb5;
+    --accent: #ff6b6b;       /* coral accent */
+
+    --bg-light: #fafafa;     /* softer neutral background */
+    --bg-dark: #e0e7ff;      
+
+    --text: #222;            /* darker text for contrast */
+    --radius: 12px;          /* rounder corners */
+    --transition: 0.25s;
+}
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-light);
+    background-image: linear-gradient(135deg, var(--bg-light) 0%, var(--bg-dark) 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+table {
+    margin: auto;
+    margin-top: 50px;
+    border-collapse: collapse;
+    width: 80%;
+    background: #fff;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-size: 0.95rem; /* slightly larger text */
+}
+
+
+nav {
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    margin: 0;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+nav a {
+    color: var(--primary);
+    margin: 0 0.75rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color var(--transition);
+}
+
+nav a:hover {
+    color: var(--primary-dark);
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+
+.center {
+    text-align: center;
+    margin-top: 120px;
+}
+
+
+.btn {
+    background: var(--primary);
+    color: #fff;
+    padding: 0.6rem 1.2rem;        /* reduced size for better fit */
+    border: none;
+    border-radius: var(--radius);
+    font-size: 0.95rem;           /* moderate text size */
+    font-weight: 600;
+    cursor: pointer;
+    transition: background var(--transition), transform var(--transition);
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+    transform: scale(1.05);
+}
+
+/* nav bar buttons should be slightly smaller */
+nav .btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+
+
+.form {
+    width: 100%;
+    max-width: 420px;        /* wider form for better layout */
+    margin: 100px auto;
+    padding: 2.5rem;
+    background: #fff;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+h1,h2,h3 {
+    color: var(--primary);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin: 0.5rem 0;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    padding: 0.75rem 0;
+    font-size: 0.9rem;
+}
+
+
+table {
+    margin: auto;
+    margin-top: 50px;
+    border-collapse: collapse;
+    width: 80%;
+    background: #fff;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background: var(--primary);
+    color: #fff;
+    font-weight: 500;
+}
+
+
+.error {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+
+@media (max-width: 768px) {
+    .center {
+        margin-top: 80px;
+    }
+
+    nav a {
+        margin: 0 0.5rem;
+    }
+
+    table {
+        width: 95%;
+    }
+}
+
+

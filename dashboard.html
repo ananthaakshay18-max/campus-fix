@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body onload="checkLogin(); updateDashboardStats()">
+
+<nav>
+<h2>Campus Fix</h2>
+<div>
+<a href="dashboard.html" class="btn">Dashboard</a>
+<a href="complaint.html" class="btn">Raise Complaint</a>
+<a href="login.html" onclick="logout()" class="btn">Logout</a>
+</div>
+</nav>
+
+
+<div class="center">
+
+<h2>
+Welcome to Campus Fix Dashboard
+</h2>
+
+<!-- stats area -->
+<div id="stats" class="stats">
+    <p>Total complaints: <span id="totalCount">0</span></p>
+    <p>Pending: <span id="pendingCount">0</span></p>
+    <p>Solved: <span id="solvedCount">0</span></p>
+</div>
+
+<a href="complaint.html"><button class="btn">Raise Complaint</button></a>
+
+<!-- admin only clear all complaints -->
+<div id="adminClear" style="margin-top:1rem; display:none;">
+    <button class="btn" onclick="clearAllComplaints()">Clear All Complaints</button>
+</div>
+
+
+<a href="view.html"><button class="btn">View Complaints</button></a>
+
+</div>
+
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

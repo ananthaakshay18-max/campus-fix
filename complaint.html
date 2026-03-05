@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Complaint</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body onload="checkLogin()">
+
+<nav>
+<h2>Campus Fix</h2>
+<div>
+<a href="dashboard.html" class="btn">Dashboard</a>
+<a href="complaint.html" class="btn">Raise Complaint</a>
+<a href="login.html" onclick="logout()" class="btn">Logout</a>
+</div>
+</nav>
+
+<div class="form">
+<h2>Raise Complaint</h2>
+<button class="btn" onclick="logout(); window.location='login.html';" style="float:right;">Logout</button>
+
+<h2>Raise Complaint</h2>
+
+<form onsubmit="return submitComplaint()">
+    <input id="title" placeholder="Problem Title">
+
+    <select id="category">
+        <option>Water</option>
+        <option>Electricity</option>
+        <option>Cleanliness</option>
+        <option>Others</option>
+    </select>
+
+    <textarea id="desc" placeholder="Description"></textarea>
+
+    <button type="submit" class="btn">Submit</button>
+</form>
+
+<p id="msg"></p>
+
+</div>
+
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
